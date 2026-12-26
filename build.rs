@@ -251,6 +251,7 @@ const LINUX_ABI: &[&str] = &[
     "illumos",
     "netbsd",
     "openbsd",
+    "plane9",
     "linux",
     "redox",
     "solaris",
